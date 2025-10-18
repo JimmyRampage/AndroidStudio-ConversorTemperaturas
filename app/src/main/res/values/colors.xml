@@ -2,4 +2,6 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="button_add">#428a1e</color>
+    <color name="button_sub">#8c1f19</color>
 </resources>

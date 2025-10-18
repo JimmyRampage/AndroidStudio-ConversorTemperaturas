@@ -5,5 +5,20 @@
         <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
     </style>
 
-    <style name="Theme.ConversorTemperatura" parent="Base.Theme.ConversorTemperatura" />
+    <style name="Theme.ConversorTemperatura" parent="Base.Theme.ConversorTemperatura" >
+
+    </style>
+    <!-- Buttons -->
+    <style name="Theme.buttons_add" parent="Base.Theme.ConversorTemperatura">
+        <item name="android:background">@color/button_add</item>
+    </style>
+    <style name="Theme.buttons_sub" parent="Base.Theme.ConversorTemperatura">
+        <item name="android:background">@color/button_sub</item>
+    </style>
+
+    <!-- Layout -->
+    <style name="Theme.layout" parent="Base.Theme.ConversorTemperatura">
+        <item name="android:paddingLeft">10dp</item>
+        <item name="android:paddingRight">10dp</item>
+    </style>
 </resources>

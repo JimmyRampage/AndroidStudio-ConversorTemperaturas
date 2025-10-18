@@ -1,3 +1,15 @@
 <resources>
     <string name="app_name">conversorTemperatura</string>
+    <string name="title">Conversor de Temperaturas</string>
+
+    <!-- Buttons -->
+    <string name="add_celcius">+ C°</string>
+    <string name="sub_celcius">- C°</string>
+    <string name="add_kelvin">+ K°</string>
+    <string name="sub_kelvin">- K°</string>
+    <string name="add_fahrenheit">+ F°</string>
+    <string name="sub_fahrenheit">- F°</string>
+
+
+
 </resources>
